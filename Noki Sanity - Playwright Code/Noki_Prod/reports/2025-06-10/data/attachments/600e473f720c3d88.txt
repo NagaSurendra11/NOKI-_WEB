@@ -1,0 +1,6 @@
+Audio Duration: 130560 ms
+Conversation started. Waiting for audio to complete...
+Popup not visible
+Matched transcript count: 0
+Expected: Asthma is common on my dad’s side. I had mild symptoms as a child but nothing serious recently.
+Actual  : Father: Diabetes.

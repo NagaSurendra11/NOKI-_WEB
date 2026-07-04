@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","236601","Generating And Regenerating Quick Templates For SOAP Note","Noki Demo Functionality","Wed May 07 15:24:12 IST 2025","passed","Wed May 07 15:28:09 IST 2025","","Generating Quick Templates Workflow Suite","",""
+"","20708","Patient creation","Noki Demo Functionality","Tue May 06 15:33:03 IST 2025","passed","Tue May 06 15:33:24 IST 2025","","Patient Workflow Suite","",""
+"","223812","English Transcript generated in Noki matches the original audio input","Noki Demo Functionality","Tue May 06 18:09:47 IST 2025","passed","Tue May 06 18:13:31 IST 2025","","Transcript Verification Workflow Suite","",""
+"","175280","SOAP note generation and Content Validation","Noki Demo Functionality","Tue May 06 17:00:03 IST 2025","passed","Tue May 06 17:02:59 IST 2025","","Patient Workflow Suite","",""

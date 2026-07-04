@@ -1,0 +1,23 @@
+Audio Duration: 130560 ms
+Conversation started. Waiting for audio to complete...
+Popup not visible
+Matched transcript count: 9
+Patient transcript edited content: Asthma is common on my dad’s side. I had mild symptoms as a child but nothing serious recently.
+Matched transcript count: 11
+Doctor transcript edited content: Her blood group is B positive. Today’s vitals are normal with a blood pressure of 120 over 80 and a heart rate of 72. The patient is currently taking Paracetamol 500 milligrams for mild fever. They have a known allergy to peanuts which causes mild hives. I’m referring the patient to a pulmonologist for further evaluation of respiratory symptoms.
+Expected: Asthma is common on my dad’s side. I had mild symptoms as a child but nothing serious recently.
+Actual  : Asthma (paternal side)
+Matched words: 6 / 19
+Expected: Her blood group is B positive. Today’s vitals are normal with a blood pressure of 120 over 80 and a heart rate of 72. The patient is currently taking Paracetamol 500 milligrams for mild fever. They have a known allergy to peanuts which causes mild hives. I’m referring the patient to a pulmonologist for further evaluation of respiratory symptoms.
+Actual  : Blood Pressure: 120/80 mmHg Heart Rate: 72 bpm
+Matched Words: [
+  'blood', 'b',
+  's',     'a',
+  'blood', 'pressure',
+  '120',   '80',
+  'a',     'heart',
+  'rate',  '72',
+  'a',     'm',
+  'a'
+]
+Matched words: 15 / 61

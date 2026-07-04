@@ -1,0 +1,47 @@
+Whisper Error for en: C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\whisper\transcribe.py:126: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Traceback (most recent call last):
+  File "C:\Users\Snigdha.Uppula\Noki_Demo\tests\transcriber_en.py", line 28, in <module>
+    result = model.transcribe(audio_file, language="en") # Use "en" for English, "es" for Spanish
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\whisper\transcribe.py", line 279, in transcribe
+    result: DecodingResult = decode_with_fallback(mel_segment)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\whisper\transcribe.py", line 195, in decode_with_fallback
+    decode_result = model.decode(segment, options)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\whisper\decoding.py", line 824, in decode
+    result = DecodingTask(model, options).run(mel)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\whisper\decoding.py", line 737, in run
+    tokens, sum_logprobs, no_speech_probs = self._main_loop(audio_features, tokens)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\whisper\decoding.py", line 687, in _main_loop
+    logits = self.inference.logits(tokens, audio_features)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\whisper\decoding.py", line 163, in logits
+    return self.model.decoder(tokens, audio_features, kv_cache=self.kv_cache)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\whisper\model.py", line 242, in forward
+    x = block(x, xa, mask=self.mask, kv_cache=kv_cache)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\whisper\model.py", line 170, in forward
+    x = x + self.mlp(self.mlp_ln(x))
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\container.py", line 240, in forward
+    input = module(input)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\Snigdha.Uppula\AppData\Local\Programs\Python\Python310\lib\site-packages\whisper\model.py", line 46, in forward
+    return F.linear(
+KeyboardInterrupt
+^C

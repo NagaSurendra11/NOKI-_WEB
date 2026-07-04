@@ -1,0 +1,6 @@
+Audio 1 Duration: 94440 ms
+Audio 2 Duration: 119510.20408163265 ms
+First Conversation started. Waiting for first audio to complete...
+Popup not visible
+Second Conversation started. Waiting for second audio to complete...
+Popup not visible

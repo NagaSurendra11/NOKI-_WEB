@@ -1,0 +1,10 @@
+Audio 1 Duration: 109897.14285714286 ms
+Audio 2 Duration: 130560 ms
+Conversation started. Waiting for first audio to complete...
+Popup did not appear within timeout.
+Popup not visible
+Conversation started. Waiting for second audio to complete...
+Popup appeared.
+Popup is visible
+Clicked YES on popup
+Number of encounters found: 2

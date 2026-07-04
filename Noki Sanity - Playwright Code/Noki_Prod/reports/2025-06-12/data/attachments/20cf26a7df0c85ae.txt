@@ -1,0 +1,2 @@
+Whisper Error for en: python: can't open file 'C:\\Users\\Snigdha.Uppula\\transcriber_en.py': [Errno 2] No such file or directory
+

@@ -1,0 +1,5 @@
+Whisper Error for en:   File "C:\Users\Snigdha.Uppula\Noki_Demo\tests\transcriber_en.py", line 20
+    sys.exit(1)" 
+               ^
+SyntaxError: unterminated string literal (detected at line 20)
+

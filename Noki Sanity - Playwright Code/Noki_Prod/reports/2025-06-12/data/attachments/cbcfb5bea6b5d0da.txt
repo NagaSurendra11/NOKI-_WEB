@@ -1,0 +1,4 @@
+Audio Duration: 109897.14285714286 ms
+Conversation started. Waiting for audio to complete...
+Popup not visible
+Matched transcript count: 0

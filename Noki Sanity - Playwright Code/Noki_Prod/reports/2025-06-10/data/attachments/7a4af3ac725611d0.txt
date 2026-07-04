@@ -1,0 +1,7 @@
+Audio Duration: 130560 ms
+Conversation started. Waiting for audio to complete...
+Popup not visible
+Matched transcript count: 0
+Matched transcript count: Asthma is common on my dad’s side. I had mild symptoms as a child but nothing serious recently.
+Expected: Asthma is common on my dad’s side. I had mild symptoms as a child but nothing serious recently.
+Actual  : History of asthma on paternal side.

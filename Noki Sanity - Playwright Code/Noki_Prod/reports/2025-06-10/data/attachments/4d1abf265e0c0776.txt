@@ -1,0 +1,3 @@
+Audio Duration: 130560 ms
+Conversation started. Waiting for audio to complete...
+Popup not visible
